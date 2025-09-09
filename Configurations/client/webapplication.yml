@@ -1,0 +1,15 @@
+id: 8d71d0a4-71f6-481b-9579-2f5e93468f85
+type: web-application
+name: WebApplication
+description: WebApplication example
+prefix: ca
+author: CodeArchitects
+target: angular@19
+architecture: single-page-application
+children:
+- id: 34bdd0d2-3f3c-4932-a8cd-31b0d2b20de8
+  type: application
+- id: 70792123-3ae8-4227-a647-7adcd63651d0
+  type: domain
+- id: f6bce9b0-d1c0-46db-9c96-58ffddea2b6e
+  type: scenario
